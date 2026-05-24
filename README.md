@@ -48,4 +48,5 @@ The old system is collapsing under the weight of its own greed. You can stay in 
 
 We provide the technology, the stability, and the vision. The rest is up to you. Stop working for paper. Claim your 12-digit ID, join the network, and start transacting in real money.
 
-Welcome to the Golden Awakening.
+Welcome to the Golden Awakening.   https://golden-coin.org/
+
